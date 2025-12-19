@@ -1,6 +1,7 @@
+from pathlib import Path
 from collections import defaultdict
 
-with open('input.txt', 'r') as f:
+with open(Path(__file__).parent / "input.txt") as f:
     data = f.read()
 
 grid = [[ch for ch in line] for line in data.splitlines()]

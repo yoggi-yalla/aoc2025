@@ -1,7 +1,8 @@
+from pathlib import Path
 from functools import cache
 from itertools import chain, combinations
 
-with open('input.txt', 'r') as f:
+with open(Path(__file__).parent / "input.txt") as f:
     data = f.read()
 
 data = data.replace('.', '0').replace('#', '1')

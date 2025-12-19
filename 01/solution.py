@@ -1,6 +1,7 @@
+from pathlib import Path
 import numpy as np
 
-with open('input.txt', 'r') as f:
+with open(Path(__file__).parent / "input.txt") as f:
     data = f.read()
 
 spins = []

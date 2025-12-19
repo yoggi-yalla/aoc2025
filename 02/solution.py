@@ -1,4 +1,6 @@
-with open('input.txt', 'r') as f:
+from pathlib import Path
+
+with open(Path(__file__).parent / "input.txt") as f:
     data = f.read()
 
 
